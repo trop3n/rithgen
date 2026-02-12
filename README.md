@@ -1,6 +1,6 @@
 # RITM Generator
 
-A web-based tool for creating abstract waveform graphics using Simplex noise and generative color palettes. Inspired by Antlii's RITM Generator.
+A web-based tool for creating abstract waveform graphics using Simplex noise and generative color palettes.
 
 ## Features
 
@@ -107,7 +107,5 @@ npm run build
 MIT License
 
 ## Credits
-
-Inspired by [Antlii's RITM Generator](https://antlii.work/RITM-Generator).
 
 Created as a learning project for creative coding with p5.js and generative art.
